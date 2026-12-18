@@ -1,0 +1,7 @@
+name = "catalogue-prices-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "PRICES"
+id = "3ead0df23a4e4514bc1ad48127078cb7"
